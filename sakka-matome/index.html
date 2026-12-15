@@ -23,15 +23,13 @@ html,body{margin:0;padding:0;height:100%;background:#F5F2F8;font-family:"Hiragin
 <body>
 <nav class="bar" role="tablist">
   <button type="button" role="tab" data-k="shokai">作家紹介</button>
-  <button type="button" role="tab" data-k="report">作家レポート</button>
   <button type="button" role="tab" data-k="tsuinou">追納チェック</button>
 </nav>
 <div class="frames" id="frames"></div>
 <script>
 var APPS = {
   shokai:  'https://script.google.com/macros/s/AKfycbxQNMdf7g7VmYyfMmVVohFIQhsLEKPY_TzKMeaGYnKm47oGLY8W9weaSU7pCyC6LN4_/exec',
-  report:  'https://script.google.com/macros/s/AKfycbwFZgduFjRCtsxTCWETlkjcDEgYCvZvIiv4DiQAloKeF3hGle_szvwc3tzvp0Eq1mfI/exec',
-  tsuinou: 'https://script.google.com/macros/s/AKfycbxQNMdf7g7VmYyfMmVVohFIQhsLEKPY_TzKMeaGYnKm47oGLY8W9weaSU7pCyC6LN4_/exec?page=tsuinou&v=6'
+  tsuinou: 'https://script.google.com/macros/s/AKfycbxQNMdf7g7VmYyfMmVVohFIQhsLEKPY_TzKMeaGYnKm47oGLY8W9weaSU7pCyC6LN4_/exec?page=tsuinou&v=10'
 };
 var frames = {}, box = document.getElementById('frames');
 function show(k){
