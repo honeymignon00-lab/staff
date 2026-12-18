@@ -1,0 +1,10 @@
+{
+  "name": "新人研修",
+  "short_name": "新人研修",
+  "display": "standalone",
+  "scope": "./",
+  "start_url": "./",
+  "background_color": "#F5F4EF",
+  "theme_color": "#F5F4EF",
+  "icons": [{ "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }]
+}
